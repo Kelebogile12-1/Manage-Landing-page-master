@@ -1,0 +1,182 @@
+
+.navigation{
+    display: flex;
+    justify-content: space-around;
+    cursor: pointer;
+}
+.hero{
+    display:flex;
+    gap: 30%;
+}
+.nav{
+    display: flex;
+    gap: 2rem;
+   list-style: none;  
+   
+}
+
+.nav li a  {
+    text-decoration: none;
+    border: none;
+    cursor: pointer;  
+   
+}  
+.start{
+    text-align: right;
+    color:hsl(0, 0%, 98%);
+}
+.orientation{
+    display:flex;
+    gap: 25%;
+}
+.main{
+padding-left: 5rem;
+    padding-right: 5rem;
+}
+
+.images{
+    display: flex;
+    padding-left: 5rem;
+    justify-content: space-around;
+    text-align: center;
+}
+.they{
+  
+    text-align: center;
+}
+.wid{
+    display: flex;
+}
+button{
+    background-color: hsl(12, 88%, 59%) ;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;  
+    padding: 10px 20px;
+    color: white;
+}
+.hover a{  
+    color:hsl(13, 100%, 96%)
+}
+.t{
+    color: hsl(228, 39%, 23%) ;
+    font-weight: 100%;
+}
+.simple{
+   background-color:hsl(12, 88%, 59%);
+   height: 10rem;
+   background-image: url(./images/bg-simplify-section-desktop.svg);
+   background-repeat: no-repeat;
+   color: white;
+   display: flex;
+   justify-content: space-around;
+  
+}.simple button{
+    background-color:hsl(13, 100%, 96%); 
+    color: hsl(12, 88%, 59%) ;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;  
+    padding: 10px 20px;
+    margin-top: 20px;
+}
+.get{
+    text-align: center;
+    margin-bottom: 6rem;
+    margin-top:3rem ;
+}
+li{
+    list-style: none;
+}
+
+ footer{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 5rem;
+    cursor: pointer;
+    background-color: hsl(233, 12%, 13%) ;
+    height: 10rem;
+    padding-top: 2%;
+ }
+
+.s{
+    color: hsl(13, 100%, 96%); 
+}
+
+.f{
+    display: flex;
+}
+.home{
+    color:hsl(0, 0%, 98%) ;
+}
+.career{
+ color:hsl(0, 0%, 98%) ;
+}
+.manage{
+    font-size: x-large;
+}
+.b{font-size: x-large;}
+
+.copy{
+    color: white;
+}
+
+
+@media all and (max-width: 480px) {
+
+.hero{
+    flex-direction: column-reverse;
+    text-align: center;
+    margin-bottom: 2rem;}
+.main{
+    display: flex;
+    flex-direction: column;
+    padding-left: 5rem;
+    padding-right: 5rem;
+}
+.navigation{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    cursor: pointer;
+}
+
+.start{
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    color:hsl(0, 0%, 98%);
+}
+.orientation{
+    display:flex;
+    gap: 25%;
+}
+.wide{
+    display: flex;
+    flex-direction:column;
+    text-align: center;
+
+
+}
+.orientation{
+    display:flex;
+    flex-direction: column;
+    
+}footer{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 5rem;
+    cursor: pointer;
+    background-color: hsl(233, 12%, 13%) ;
+    height: 15rem;
+    width: 150%;
+   align-items: center;
+   
+ }.simple{
+   height: 10rem;
+   width:170%
+  
+
+ }
+ 
+}
